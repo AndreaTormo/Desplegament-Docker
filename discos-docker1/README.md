@@ -11,8 +11,8 @@ Docker Desktop (o Docker Engine) con Docker Compose y conexión a Internet para 
 Publica primero este repositorio en GitHub, GitLab u otro remoto accesible y sustituye la URL de ejemplo por la URL real:
 
 ```bash
-git clone <URL_REAL_DEL_REPOSITORIO>
-cd <CARPETA_DEL_CLON>
+git clone https://github.com/AndreaTormo/Desplegament-Docker.git
+cd Desplegament-Docker
 ```
 
 En PowerShell, copia el ejemplo de configuración y edita `.env` para establecer contraseñas y un secreto JWT propios:
