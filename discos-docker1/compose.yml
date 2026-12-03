@@ -4,9 +4,9 @@ services:
     build: ./postgres
     restart: unless-stopped
     environment:
-      POSTGRES_USER: ${DB_USER:?Falta DB_USER en .env}
-      POSTGRES_PASSWORD: ${DB_PASSWORD:?Falta DB_PASSWORD en .env}
-      POSTGRES_DB: ${DB_NAME:?Falta DB_NAME en .env}
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: ${DB_NAME}
     volumes:
       - datos-db:/var/lib/postgresql/data
     healthcheck:
@@ -20,12 +20,12 @@ services:
     build: .
     restart: unless-stopped
     environment:
-      DB_USER: ${DB_USER:?Falta DB_USER en .env}
-      DB_PASSWORD: ${DB_PASSWORD:?Falta DB_PASSWORD en .env}
-      DB_NAME: ${DB_NAME:?Falta DB_NAME en .env}
+      DB_USER: ${DB_USER:?}
+      DB_PASSWORD: ${DB_PASSWORD}
+      DB_NAME: ${DB_NAME}
       DB_HOST: db
       DB_PORT: 5432
-      JWT_SECRET: ${JWT_SECRET:?Falta JWT_SECRET en .env}
+      JWT_SECRET: ${JWT_SECRET}
       PORT: 3051
       NODE_ENV: production
     ports:
